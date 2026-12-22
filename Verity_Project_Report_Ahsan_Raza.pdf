@@ -1,0 +1,141 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Length 850 >>
+stream
+BT
+/F1 18 Tf
+48 750 Td
+(VERITY) Tj
+/F1 10 Tf
+0 -24 Td
+(Assignment Similarity Checker) Tj
+0 -18 Td
+(Artificial Intelligence | Individual Project) Tj
+0 -18 Td
+(Student: Ahsan Raza) Tj
+0 -18 Td
+(SAP ID: 70176254) Tj
+0 -18 Td
+(PROJECT PURPOSE) Tj
+0 -18 Td
+(Verity is a locally hosted web application that helps teachers compare plain-text) Tj
+0 -18 Td
+(student assignments. It calculates similarity for every unique pair and highlights) Tj
+0 -18 Td
+(submissions for human review. A similarity flag is not a final finding of plagiarism.) Tj
+0 -18 Td
+(ARCHITECTURE) Tj
+0 -18 Td
+(Browser interface \(HTML, CSS, JavaScript\) sends submissions to the Flask HTTP API.) Tj
+0 -18 Td
+(Python validates the request, tokenizes text and computes pairwise cosine similarity.) Tj
+0 -18 Td
+(Flask returns sorted JSON results for the results table and CSV export.) Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+5 0 obj
+<< /Length 1012 >>
+stream
+BT
+/F1 18 Tf
+48 750 Td
+(TECHNOLOGIES) Tj
+/F1 10 Tf
+0 -24 Td
+(Implementation and Features) Tj
+0 -18 Td
+(Python 3 and Flask provide the local server and JSON API. Python standard-library) Tj
+0 -18 Td
+(modules re, collections.Counter and math implement tokenization and cosine similarity.) Tj
+0 -18 Td
+(HTML5, CSS and JavaScript provide the responsive interface and upload workflow.) Tj
+0 -18 Td
+(WORKFLOW) Tj
+0 -18 Td
+(1. Upload multiple TXT assignments or load demo submissions. 2. Choose a review) Tj
+0 -18 Td
+(threshold. 3. The browser sends text to POST /api/scan. 4. Python creates term-frequency) Tj
+0 -18 Td
+(vectors and calculates cosine similarity for every unique pair. 5. Results are sorted) Tj
+0 -18 Td
+(and labeled for review.) Tj
+0 -18 Td
+(FEATURES) Tj
+0 -18 Td
+(Multiple TXT uploads; drag and drop; demo data; adjustable threshold; pairwise results;) Tj
+0 -18 Td
+(overview statistics; visual similarity bars; review status badges; CSV export; request) Tj
+0 -18 Td
+(validation and size limits.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+7 0 obj
+<< /Length 966 >>
+stream
+BT
+/F1 18 Tf
+48 750 Td
+(RUN AND SCOPE) Tj
+/F1 10 Tf
+0 -24 Td
+(Run Locally) Tj
+0 -18 Td
+(Install Python 3.10 or newer. In the project directory run: python -m venv .venv;) Tj
+0 -18 Td
+(.venv\\Scripts\\Activate.ps1; pip install -r requirements.txt; python app.py. Open) Tj
+0 -18 Td
+(http://127.0.0.1:5000 in a browser.) Tj
+0 -18 Td
+(LIMITATIONS) Tj
+0 -18 Td
+(This demo accepts plain TXT files only and compares submissions with each other. It does) Tj
+0 -18 Td
+(not extract PDF or Word files and does not search the internet or academic databases.) Tj
+0 -18 Td
+(Similarity can have legitimate causes, so an instructor must review flagged work and) Tj
+0 -18 Td
+(context.) Tj
+0 -18 Td
+(SUBMISSION) Tj
+0 -18 Td
+(Ahsan Raza | SAP ID 70176254 | Artificial Intelligence | Individual project.) Tj
+0 -18 Td
+(GitHub repository URL: Add after creating and pushing the repository.) Tj
+0 -18 Td
+(Video: Add the recorded voiceover demonstration to the included video folder.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000001028 00000 n 
+0000001154 00000 n 
+0000002218 00000 n 
+0000002344 00000 n 
+0000003361 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+3487
+%%EOF
