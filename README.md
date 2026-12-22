@@ -36,7 +36,7 @@ Python 3, Flask, HTML5, CSS3, JavaScript, JSON, CSV, cosine similarity and Pytho
 Each document is tokenized into lowercase words. Term counts form vectors; cosine similarity is calculated for every unique pair and rounded to a percentage. The score finds textual overlap patterns but is not a plagiarism verdict. This version accepts plain `.txt` files only and compares submissions only with each other; it does not search the internet or external academic databases. A teacher should inspect flagged work and consider citations, assignment prompts and context.
 
 ## GitHub repository
-Add the repository URL here after the project is pushed: **[GitHub repository link to be added]**.
+Add the repository URL here after the project is pushed:(https://github.com/Arsela257/Assignment-Integrity-Studio.....Verity)
 
 ## Video demonstration
 The student will add the screen recording to the submission ZIP after recording.
